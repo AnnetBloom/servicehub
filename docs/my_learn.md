@@ -84,3 +84,21 @@ dispatch() не выполняет Job сразу. Он кладёт её в Red
 А отдельный процесс:
 php artisan queue:work redis
 потом забирает её из Redis и выполняет.
+
+***
+
+Vue Router?
+
+Это библиотека, которая связывает URL с Vue-компонентами.
+
+Например:
+URL	Компонент
+/dashboard	DashboardView
+/companies	CompaniesView
+/contacts	ContactsView
+/sites	SitesView
+/contracts	ContractsView
+/devices	DevicesView
+/tickets	TicketsView
+
+***
